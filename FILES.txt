@@ -168,7 +168,7 @@ claude-agent/
 DEPLOYMENT CHECKLIST:
 ====================
 
-□ Create GitHub repository (vikrant-project/ai-agent-offline)
+□ Create GitHub repository (dreamagent-xyz/ai-agent-offline)
 □ Push all files to GitHub
 □ SSH into VPS
 □ Run check-system.sh (optional but recommended)

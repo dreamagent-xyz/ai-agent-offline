@@ -24,7 +24,7 @@ All 13 core files + extras:
 ### Step 1: Create GitHub Repository
 
 1. Go to: https://github.com/new
-2. Owner: `vikrant-project`
+2. Owner: `dreamagent-xyz`
 3. Repository name: `ai-agent-offline`
 4. Description: `Fully offline self-hosted Claude-like AI agent`
 5. Public repository
@@ -41,13 +41,13 @@ git init
 git add .
 git commit -m "Complete offline Claude AI agent - All 13 files"
 git branch -M main
-git remote add origin https://github.com/vikrant-project/ai-agent-offline.git
+git remote add origin https://github.com/dreamagent-xyz/ai-agent-offline.git
 git push -u origin main
 ```
 
 **OR** if you have a personal access token:
 ```bash
-git remote add origin https://YOUR_TOKEN@github.com/vikrant-project/ai-agent-offline.git
+git remote add origin https://YOUR_TOKEN@github.com/dreamagent-xyz/ai-agent-offline.git
 git push -u origin main
 ```
 
@@ -57,11 +57,11 @@ SSH into your VPS:
 
 ```bash
 # Quick method (once repo is public)
-curl -fsSL https://raw.githubusercontent.com/vikrant-project/ai-agent-offline/main/install.sh | sudo bash
+curl -fsSL https://raw.githubusercontent.com/dreamagent-xyz/ai-agent-offline/main/install.sh | sudo bash
 
 # OR manual method
 ssh root@your-vps-ip
-wget https://github.com/vikrant-project/ai-agent-offline/archive/refs/heads/main.zip
+wget https://github.com/dreamagent-xyz/ai-agent-offline/archive/refs/heads/main.zip
 unzip main.zip
 cd ai-agent-offline-main
 sudo ./install.sh

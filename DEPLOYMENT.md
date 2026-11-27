@@ -2,7 +2,7 @@
 
 ## Step 1: Create GitHub Repository
 
-1. Go to https://github.com/vikrant-project
+1. Go to https://github.com/dreamagent-xyz
 2. Click "New Repository"
 3. Name: `ai-agent-offline`
 4. Description: "Fully offline self-hosted Claude-like AI agent"
@@ -22,7 +22,7 @@ git init
 git add .
 git commit -m "Initial commit: Complete offline Claude AI agent"
 git branch -M main
-git remote add origin https://github.com/vikrant-project/ai-agent-offline.git
+git remote add origin https://github.com/dreamagent-xyz/ai-agent-offline.git
 git push -u origin main
 ```
 
@@ -41,7 +41,7 @@ Once files are on GitHub:
 ssh root@your-vps-ip
 
 # Install using the automated script
-curl -fsSL https://raw.githubusercontent.com/vikrant-project/ai-agent-offline/main/install.sh -o install.sh
+curl -fsSL https://raw.githubusercontent.com/dreamagent-xyz/ai-agent-offline/main/install.sh -o install.sh
 chmod +x install.sh
 sudo ./install.sh
 ```
